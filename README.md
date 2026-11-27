@@ -10,7 +10,7 @@ This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fath
 
 ## Download
 
-The [latest release](https://github.com/EGKrb/fathom-remill/releases/latest) has `remill-windows-x64.zip` (`remill-lift-17.exe` and `semantics\*.bc`: `amd64`, `amd64_avx`, `amd64_avx512`, `x86`, `x86_avx`) and `SHA256SUMS`.
+The [latest release](https://github.com/EGKrb/fathom-remill/releases/latest) has `remill-windows-x64.zip` (`remill-lift-17.exe` and `semantics\*.bc`: `amd64`, `amd64_avx`, `amd64_avx512`, `x86`, `x86_avx`, `x86_avx512`) and `SHA256SUMS`.
 
 ## Use
 

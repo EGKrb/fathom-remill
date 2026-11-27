@@ -10,7 +10,7 @@ Ce dépôt est le dossier `remill` de [Fathom](https://github.com/EGKrb/Fathom) 
 
 ## Téléchargement
 
-La [dernière release](https://github.com/EGKrb/fathom-remill/releases/latest) contient `remill-windows-x64.zip` (`remill-lift-17.exe` et `semantics\*.bc` : `amd64`, `amd64_avx`, `amd64_avx512`, `x86`, `x86_avx`) et `SHA256SUMS`.
+La [dernière release](https://github.com/EGKrb/fathom-remill/releases/latest) contient `remill-windows-x64.zip` (`remill-lift-17.exe` et `semantics\*.bc` : `amd64`, `amd64_avx`, `amd64_avx512`, `x86`, `x86_avx`, `x86_avx512`) et `SHA256SUMS`.
 
 ## Utilisation
 
