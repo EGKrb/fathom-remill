@@ -44,6 +44,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1 [-Deps C:\remill-deps]
 
 There is no CI: the LLVM superbuild takes hours, beyond what a hosted runner gives.
 
+The paths of the build are compiled into the executables (LLVM's and remill's sources in their messages, remill's build tree as a search path for the semantics). To keep the builder's user name out of them, run the script from a substituted drive: `subst L: %USERPROFILE%`, then `powershell -File L:\<path to remill>\build.ps1 -Deps L:\remill-deps` (Fathom's releases are built so).
+
 ## Changes to remill
 
 See [`third_party/FATHOM.md`](third_party/FATHOM.md): the semantics are also looked for next to the executable (`semantics\`), so that remill works wherever it is installed; LLVM is built with clang only (not lld and clang-tools-extra, which remill does not use), without zlib and zstd.

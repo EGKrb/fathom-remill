@@ -3,6 +3,15 @@
 This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fathom), on its own. Its history
 before this repository is in [Fathom's changelog](https://github.com/EGKrb/Fathom/blob/main/CHANGELOG.md).
 
+## [1.0.1] - 2026-12-03
+
+The `remill` folder of Fathom 1.12.0.
+
+- `remill-windows-x64.zip` built again from a substituted drive: the executable no longer holds the builder's user
+  profile path (LLVM's and remill's source paths, remill's build tree); the README says how.
+- `build.ps1` prefers Visual Studio 2022 (the superbuild and what links it must share its C++ library; `vswhere -latest`
+  could pick a newer Visual Studio).
+
 ## [1.0.0] - 2026-11-27
 
 First release as a repository of its own: the `remill` folder of Fathom 1.11.0 (commit `21b031bb`).
