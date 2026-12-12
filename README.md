@@ -6,7 +6,7 @@
 
 [remill](https://github.com/lifting-bits/remill) (Trail of Bits) translates machine code into LLVM bitcode: each instruction becomes calls to its semantics, written in C++ and compiled to LLVM IR, over a `State` structure that holds the registers. remill targets Linux and macOS; this is a **Windows build** of it: `remill-lift-17.exe`, with the x86 and x64 semantics next to it, that needs only Windows and the Visual C++ runtime.
 
-This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fathom) (a debugger based on x64dbg), on its own. It is developed in Fathom, where the `remill.lift` command of ExtraCmds lifts a function of the debuggee; `remill-lift-17.exe` works without Fathom too.
+This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fathom) (a debugger based on x64dbg), a submodule there, where the `remill.lift` command of ExtraCmds lifts a function of the debuggee; `remill-lift-17.exe` works without Fathom too.
 
 ## Download
 

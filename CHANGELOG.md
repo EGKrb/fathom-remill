@@ -1,7 +1,14 @@
 # Changelog
 
-This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fathom), on its own. Its history
+This repository is the `remill` folder of [Fathom](https://github.com/EGKrb/Fathom), a submodule there. Its history
 before this repository is in [Fathom's changelog](https://github.com/EGKrb/Fathom/blob/main/CHANGELOG.md).
+
+## [Unreleased]
+
+- Fathom includes this repository as its `remill` submodule: remill is developed here, no longer copied from
+  Fathom.
+- `LICENSE` is the GPL-3.0 text as published by the FSF (it was x64dbg's copy, with its plugin section), so GitHub
+  recognizes it.
 
 ## [1.0.1] - 2026-12-03
 
